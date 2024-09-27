@@ -1,0 +1,29 @@
+[
+    {
+        "id":"23",
+        "phase":{
+            "1":{
+                "LaneGroup":["LG01","LG03"]
+            },
+            "2":{
+                "LaneGroup":[]
+            },
+            "3":{
+                "LaneGroup":["LG02","LG04"]
+            }
+            
+        }
+    },
+    {
+        "id":"00",
+        "phase":{
+            "1":{
+                "LaneGroup":["LG01","LG03"]
+            },
+            "2":{
+                "LaneGroup":["LG02","LG04"]
+            }
+            
+        }
+    }
+]

@@ -1,0 +1,65 @@
+[
+    {
+        "intr_name":"Taoyuan_YanpingZhshan_",
+        "lanegroup":
+        [
+            {
+                "lg_id":"LG01",
+                "dir":"D1",
+                "lane":[
+                    {
+                        "laneid":"101",
+                        "saturateflowrate":1800.0,
+                        "turntype":"LT"
+                    },
+                    {
+                        "laneid":"102",
+                        "saturateflowrate":1800.0,
+                        "turntype":"TR"
+                    }
+                ]
+            },
+            {
+                "lg_id":"LG02",
+                "dir":"D2",
+                "lane":[
+                    {
+                        "laneid":"201",
+                        "saturateflowrate":1800.0,
+                        "turntype":"LTR"
+                    }
+                ]
+            },
+            {
+                "lg_id":"LG03",
+                "dir":"D3",
+                "lane":[
+                    {
+                        "laneid":"301",
+                        "saturateflowrate":1800.0,
+                        "turntype":"LT"
+                    },
+                    {
+                        "laneid":"302",
+                        "saturateflowrate":1800.0,
+                        "turntype":"TR"
+                    }
+                ]
+            },
+            {
+                "lg_id":"LG04",
+                "dir":"D4",
+                "lane":[
+                    {
+                        "laneid":"401",
+                        "saturateflowrate":1800.0,
+                        "turntype":"LTR"
+                    }
+                ]
+            }
+
+        ]
+
+    }
+
+]

@@ -1,0 +1,92 @@
+[
+    {
+      "sigsetid": "1",
+      "phaseorderid":"23",
+      "cycle":120,
+      "offset":0,
+      "phase": [
+        {
+          "id":"1",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        },
+        {
+          "id":"2",
+          "G": 5,
+          "Pedflash": 0,
+          "PedRed": 0,
+          "Y": 0,
+          "R": 0
+        },
+        {
+          "id":"3",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        }
+      ]
+    },
+    {
+      "sigsetid": "2",
+      "phaseorderid":"23",
+      "cycle":120,
+      "offset":0,
+      "phase": [
+        {
+          "id":"1",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        },
+        {
+          "id":"2",
+          "G": 5,
+          "Pedflash": 0,
+          "PedRed": 0,
+          "Y": 0,
+          "R": 0
+        },
+        {
+          "id":"3",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        }
+      ]
+    },
+    {
+      "sigsetid": "3",
+      "phaseorderid":"00",
+      "cycle":90,
+      "offset":0,
+      "phase": [
+        {
+          "id":"1",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        },
+        {
+          "id":"2",
+          "G": 0,
+          "Pedflash": 5,
+          "PedRed": 0,
+          "Y": 3,
+          "R": 2
+        }
+      ]
+    }
+    
+
+  ]

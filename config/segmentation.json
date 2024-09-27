@@ -1,0 +1,430 @@
+[
+    {
+  
+      "daygroup": 1,
+      "seq_index": 1,
+      "sigsetid": "1",
+      "beg_time": "00:00",
+      "end_time": "06:00"
+    },
+    {
+      "daygroup": 1,
+      "seq_index": 2,
+      "sigsetid": "2",
+      "beg_time": "06:00",
+      "end_time": "07:00"
+    },
+  
+    {
+      "daygroup": 1,
+      "seq_index": 3,
+      "sigsetid": "1",
+      "beg_time": "07:00",
+      "end_time": "09:00"
+    },
+
+    {
+      "daygroup": 1,
+      "seq_index": 4,
+      "sigsetid": "2",
+      "beg_time": "09:00",
+      "end_time": "16:30"
+    },
+  
+    {
+      "daygroup": 1,
+      "seq_index": 5,
+      "sigsetid": "1",
+      "beg_time": "16:00",
+      "end_time": "20:00"
+    },
+  
+    {
+      "daygroup": 1,
+      "seq_index": 6,
+      "sigsetid": "3",
+      "beg_time": "20:00",
+      "end_time": "23:00"
+    },
+  
+    {
+      "daygroup": 1,
+      "seq_index": 7,
+      "sigsetid": "1",
+      "beg_time": "23:00",
+      "end_time": "00:00"
+    },
+
+    {
+  
+        "daygroup": 2,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+        
+      },
+      {
+        "daygroup": 2,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 2,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 2,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:30"
+        
+      },
+    
+      {
+        "daygroup": 2,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:00",
+        "end_time": "20:00"
+        
+      },
+    
+      {
+        "daygroup": 2,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "20:00",
+        "end_time": "23:00"
+        
+      },
+    
+      {
+        "daygroup": 2,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      },
+
+      {
+  
+        "daygroup": 3,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+        
+      },
+      {
+        "daygroup": 3,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 3,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 3,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:00"
+        
+      },
+    
+      {
+        "daygroup": 3,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:00",
+        "end_time": "20:00"
+        
+      },
+    
+      {
+        "daygroup": 3,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "20:00",
+        "end_time": "23:00"
+        
+      },
+    
+      {
+        "daygroup": 3,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      },
+
+      {
+  
+        "daygroup": 4,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+      },
+      {
+        "daygroup": 4,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 4,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 4,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:30"
+        
+      },
+    
+      {
+        "daygroup": 4,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:00",
+        "end_time": "20:00"
+        
+      },
+    
+      {
+        "daygroup": 4,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "20:00",
+        "end_time": "23:00"
+        
+      },
+    
+      {
+        "daygroup": 4,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      },
+
+      {
+  
+        "daygroup": 5,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+        
+      },
+      {
+        "daygroup": 5,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 5,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 5,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:30"
+        
+      },
+    
+      {
+        "daygroup": 5,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:00",
+        "end_time": "20:00"
+        
+      },
+    
+      {
+        "daygroup": 5,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "16:00",
+        "end_time": "20:00"
+        
+      },
+    
+      {
+        "daygroup": 5,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      },
+
+      {
+  
+        "daygroup": 6,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+        
+      },
+      {
+        "daygroup": 6,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 6,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 6,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:30"
+        
+      },
+    
+      {
+        "daygroup": 6,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:30",
+        "end_time": "19:00"
+        
+      },
+    
+      {
+        "daygroup": 6,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "19:00",
+        "end_time": "23:00"
+        
+      },
+    
+      {
+        "daygroup": 6,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      },
+
+      {
+  
+        "daygroup": 7,
+        "seq_index": 1,
+        "sigsetid": "1",
+        "beg_time": "00:00",
+        "end_time": "06:00"
+        
+      },
+      {
+        "daygroup": 7,
+        "seq_index": 2,
+        "sigsetid": "2",
+        "beg_time": "06:00",
+        "end_time": "07:00"
+        
+      },
+    
+      {
+        "daygroup": 7,
+        "seq_index": 3,
+        "sigsetid": "1",
+        "beg_time": "07:00",
+        "end_time": "09:00"
+        
+      },
+  
+      {
+        "daygroup": 7,
+        "seq_index": 4,
+        "sigsetid": "2",
+        "beg_time": "09:00",
+        "end_time": "16:30"
+        
+      },
+    
+      {
+        "daygroup": 7,
+        "seq_index": 5,
+        "sigsetid": "1",
+        "beg_time": "16:30",
+        "end_time": "19:00"
+        
+      },
+    
+      {
+        "daygroup": 7,
+        "seq_index": 6,
+        "sigsetid": "3",
+        "beg_time": "19:00",
+        "end_time": "23:00"
+        
+      },
+    
+      {
+        "daygroup": 7,
+        "seq_index": 7,
+        "sigsetid": "1",
+        "beg_time": "23:00",
+        "end_time": "00:00"
+      }
+  ]
+  
+   
