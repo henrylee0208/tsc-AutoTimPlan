@@ -1,0 +1,33 @@
+[
+    {
+      "planid": "11",
+      "phaseorderid":"00",
+      "cycle":90,
+      "offset":0,
+      "phaseG": [43,37]
+    },
+    {
+      "planid": "12",
+      "phaseorderid":"23",
+      "cycle":120,
+      "offset":0,
+      "phase":[66,5,39]
+    },
+    {
+      "planid": "13",
+      "phaseorderid":"23",
+      "cycle":120,
+      "offset":0,
+      "phase": [68,5,37]
+    },
+    {
+      "sigsetid": "14",
+      "phaseorderid":"00",
+      "cycle":90,
+      "offset":0,
+      "phase": [42,38]
+    }
+
+    
+
+  ]

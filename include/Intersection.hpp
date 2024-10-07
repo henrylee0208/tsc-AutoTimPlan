@@ -4,6 +4,7 @@
 #include <string>
 #include <memory>
 #include <iostream>
+#include <fstream>
 #include "DataType.hpp"
 #include "nlohmann/json.hpp"
 #include "param.hpp"
@@ -13,13 +14,14 @@
 
 class Intersection {
 public:
-    Intersection(nlohmann::json itr);
-    // Intersection(int numDirections);
-
+    Intersection();
+    // Intersection(nlohmann::json itr);
     ~Intersection();
 
     void addLaneGroup(std::unique_ptr<LaneGroup> laneGroup);
     void printIntersectionInfo() const;
+
+    std::vector<std::shared_ptr<LaneGroup>> getLaneGroups();
 
     // get  findSaturationFlowRate by number of LaneNumber
     // double findSaturationFlowRate(int laneNumber) const;
@@ -36,6 +38,6 @@ private:
     // int numLaneGroup;
     
     
-    std::vector<std::unique_ptr<LaneGroup>> laneGroups;
+    std::vector<std::shared_ptr<LaneGroup>> laneGroups;
     nlohmann::json intr;
 };

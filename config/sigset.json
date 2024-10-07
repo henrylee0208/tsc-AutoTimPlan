@@ -4,30 +4,32 @@
       "phaseorderid":"23",
       "cycle":120,
       "offset":0,
+      "min_G":20,
+      "max_G":80,
       "phase": [
         {
-          "id":"1",
+          "phid":"1",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         },
         {
-          "id":"2",
+          "phid":"2",
           "G": 5,
-          "Pedflash": 0,
+          "PedFlash": 0,
           "PedRed": 0,
           "Y": 0,
-          "R": 0
+          "AR": 0
         },
         {
-          "id":"3",
+          "phid":"3",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         }
       ]
     },
@@ -36,30 +38,32 @@
       "phaseorderid":"23",
       "cycle":120,
       "offset":0,
+      "min_G":20,
+      "max_G":80,
       "phase": [
         {
-          "id":"1",
+          "phid":"1",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         },
         {
-          "id":"2",
+          "phid":"2",
           "G": 5,
-          "Pedflash": 0,
+          "PedFlash": 0,
           "PedRed": 0,
           "Y": 0,
-          "R": 0
+          "AR": 0
         },
         {
-          "id":"3",
+          "phid":"3",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         }
       ]
     },
@@ -68,22 +72,24 @@
       "phaseorderid":"00",
       "cycle":90,
       "offset":0,
+      "min_G":20,
+      "max_G":80,
       "phase": [
         {
-          "id":"1",
+          "phid":"1",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         },
         {
-          "id":"2",
+          "phid":"2",
           "G": 0,
-          "Pedflash": 5,
+          "PedFlash": 5,
           "PedRed": 0,
           "Y": 3,
-          "R": 2
+          "AR": 2
         }
       ]
     }

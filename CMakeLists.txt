@@ -11,6 +11,6 @@ include_directories(lib)
 
 file(GLOB SOURCES "src/*.cpp")
 
-add_executable( TSC_TAOYUAN_YanpingZhshan
-                "main/main_YanpingZhshan.cpp"
+add_executable( TSC_TAOYUAN
+                "main/main.cpp"
                 ${SOURCES})

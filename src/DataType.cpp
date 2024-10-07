@@ -1,7 +1,7 @@
 
 #include "DataType.hpp"
 
-const char* turnTypeToString(TurnType turnType) {
+std::string turnTypeToString(TurnType turnType) {
     switch (turnType) {
         case TurnType::L:
             return "L";
@@ -22,9 +22,75 @@ const char* turnTypeToString(TurnType turnType) {
     }
 }
 
+std::string turnTypeToString(std::vector<TurnType> turnType) {
+    
+    std::string s_out="";
+    for (auto& turn : turnType){
+        switch (turn) {
+            case TurnType::L:
+                s_out=s_out+ "L";
+                break;
+            case TurnType::T:
+                s_out=s_out+ "T";
+                break;
+            case TurnType::R:
+                s_out=s_out+ "R";
+                break;
+            case TurnType::LT:
+                s_out=s_out+ "LT";
+                break;
+            case TurnType::TR:
+                s_out=s_out+ "TR";
+                break;
+            case TurnType::LR:
+                s_out=s_out+ "LR";
+                break;
+            case TurnType::LTR:
+                s_out=s_out+ "LTR";
+                break;
+            default:
+                s_out=s_out+ "N";
+                break;
+        }
+    }
+    return s_out;
+   
+}
+
+// 這個函數將 TurnType 轉換為對應的字母集合
+std::vector<TurnType> getTurnTypeLetters(TurnType type) {
+
+    std::vector<TurnType> sturntype;
+    switch (type) {
+        case TurnType::L: sturntype.push_back(TurnType::L);
+        case TurnType::T: sturntype.push_back(TurnType::T);
+        case TurnType::R: sturntype.push_back(TurnType::R);
+        case TurnType::LT: 
+            sturntype.push_back(TurnType::L);
+            sturntype.push_back(TurnType::T);
+        case TurnType::TR: 
+            sturntype.push_back(TurnType::T);
+            sturntype.push_back(TurnType::R);
+        case TurnType::LR: 
+            sturntype.push_back(TurnType::L);
+            sturntype.push_back(TurnType::R);
+
+        case TurnType::LTR:
+            sturntype.push_back(TurnType::L);
+            sturntype.push_back(TurnType::T);
+            sturntype.push_back(TurnType::R);
+
+        default:
+            break;
+    }
+
+    return sturntype;
+
+}
+
 TurnType stringToTurnType(std::string s) {
-    // 將字串排序，確保 "TLR" 等價於 "LTR"
     if (s == "L") return TurnType::L;
+    else if (s == "S") return TurnType::T;
     else if (s == "T") return TurnType::T;
     else if (s == "R") return TurnType::R;
     else if (s == "LT") return TurnType::LT;
@@ -40,4 +106,57 @@ TurnType stringToTurnType(std::string s) {
     else if (s == "RTL") return TurnType::LTR;
     else if (s == "RLT") return TurnType::LTR;
     else return TurnType::N;
+}
+
+bool isTurnTypeExists(std::vector<TurnType> v_turn, TurnType turn){
+
+    for (auto const& t : v_turn){
+
+        if(t ==turn){
+            return true;
+        }
+    }
+    return false;
+}
+
+std::string dateToString(const std::tm& time) {
+    char buffer[100];
+    // 使用 strftime 將 std::tm 轉換為指定格式的字符串
+    std::strftime(buffer, sizeof(buffer), "%Y-%m-%d", &time);
+    return std::string(buffer);
+}
+
+// Helper function to parse a time string into std::tm format (time without date).
+std::tm parseTime(const std::string& timeStr) {
+    std::tm time = {};
+    std::istringstream ss(timeStr);
+    ss >> std::get_time(&time, "%H:%M");
+    if (ss.fail()) {
+        std::cerr << "Failed to parse time: " << timeStr << std::endl;
+    }
+    return time;
+}
+
+
+std::string currentDateTime() {
+    std::time_t now = std::time(nullptr);
+    char buf[80];
+
+    std::tm localTime;
+    localtime_s(&localTime, &now);  // 使用 localtime_s 替代 localtime
+
+    std::strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &localTime);  // 傳入本地時間的指標
+
+    return std::string(buf);
+}
+
+void writeLog(const std::string& message) {
+    std::string logname = PATH_LOGFILE;
+    std::ofstream logfile(logname, std::ios_base::app); // 以追加模式打開文件
+    if (logfile.is_open()) {
+        logfile << "[" << currentDateTime() << "] " << message << std::endl;
+        logfile.close();
+    } else {
+        std::cerr << "Unable to open log file." << std::endl;
+    }
 }

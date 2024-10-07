@@ -1,0 +1,36 @@
+[
+    {
+        "segmentationtype":3,
+        "segcount":7,
+        "seg":[
+            {
+                "beg_time":"00:00",
+                "planid":"11"
+            },
+            {
+                "beg_time":"06:00",
+                "planid":"12"
+            },
+            {
+                "beg_time":"07:00",
+                "planid":"13"
+            },
+            {
+                "beg_time":"09:00",
+                "planid":"14"
+            },
+            {
+                "beg_time":"16:00",
+                "planid":"15"
+            },
+            {
+                "beg_time":"20:00",
+                "planid":"16"
+            },
+            {
+                "beg_time":"23:00",
+                "planid":"17"
+            },
+        ]
+    }
+]

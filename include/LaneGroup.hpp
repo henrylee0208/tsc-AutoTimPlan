@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 #include <iostream>
+#include <vector>
 #include "param.hpp"
 #include "DataType.hpp"
 #include "Lane.hpp"
@@ -16,12 +17,20 @@ class LaneGroup {
         void printLaneGroupInfo() const;
         void setSaturationFlowRate();
 
+        std::string getlgName();
+        std::string getdApproachName();
+        std::vector<TurnType> getlgturntype();
+        double getsaturationflowrate();
+        bool isTurnTypeExists(const std::vector<TurnType>& turnTypes, TurnType newTurnType);
+
+
     private:
         Lane* lanes;  
         int numLanes;
         double saturateflowrate;
         std::string lgName;
-        std::string dirName;
+        std::string ApproachName;
+        std::vector<TurnType> lgturntype;
         
 
     

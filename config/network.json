@@ -1,6 +1,6 @@
 [
     {
-        "intr_name":"Taoyuan_YanpingZhshan_",
+        "intr_name":"Taoyuan_YanpingZhshan",
         "lanegroup":
         [
             {
@@ -9,12 +9,12 @@
                 "lane":[
                     {
                         "laneid":"101",
-                        "saturateflowrate":1800.0,
+                        "saturateflowrate":1000.0,
                         "turntype":"LT"
                     },
                     {
                         "laneid":"102",
-                        "saturateflowrate":1800.0,
+                        "saturateflowrate":1000.0,
                         "turntype":"TR"
                     }
                 ]
@@ -36,12 +36,12 @@
                 "lane":[
                     {
                         "laneid":"301",
-                        "saturateflowrate":1800.0,
+                        "saturateflowrate":1000.0,
                         "turntype":"LT"
                     },
                     {
                         "laneid":"302",
-                        "saturateflowrate":1800.0,
+                        "saturateflowrate":1000.0,
                         "turntype":"TR"
                     }
                 ]

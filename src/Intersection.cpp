@@ -4,9 +4,27 @@
 
 // }
 
-Intersection::Intersection(nlohmann::json itr): intr(itr){
-    if (itr.empty()){
-        std::cerr<<"network.json is empty"<<std::endl;
+Intersection::Intersection(){
+
+    nlohmann::json network;
+
+    try {
+    // Example of loading a large JSON file
+        std::ifstream file_net(PATH_NETWORK);
+        file_net >> network; // Read and parse JSON from the file
+    } catch (const std::exception& e) {
+        writeLog("[ERROR] load network.json failed");
+        std::cerr << "Error loading JSON data: " << e.what() << std::endl;
+        exit(1);
+    }
+    
+    intr = network[0];
+
+
+    if (intr.empty()){
+        writeLog("[ERROR] load network.json failed");
+        exit(1);
+        // std::cerr<<"network.json is empty"<<std::endl;
     }
     this->intr_name =  intr["intr_name"];
 
@@ -35,13 +53,17 @@ Intersection::~Intersection() {
 }
 
 void Intersection::addLaneGroup(std::unique_ptr<LaneGroup> lg) {
-    this->laneGroups.push_back(std::move(lg));  // Âà²¾ LaneGroup ªº©Ò¦³Åv
+    this->laneGroups.push_back(std::move(lg));  // ï¿½à²¾ LaneGroup ï¿½ï¿½ï¿½Ò¦ï¿½ï¿½v
+}
+
+std::vector<std::shared_ptr<LaneGroup>> Intersection:: getLaneGroups(){
+    return this->laneGroups;
 }
 
 void Intersection::printIntersectionInfo() const {
 
     std::cout << "Intersection : " << intr_name << std::endl;
     for (size_t i = 0; i < laneGroups.size(); ++i) {
-        laneGroups[i]->printLaneGroupInfo();  // ¥´¦L¨C­Ó LaneGroup ªº«H®§
+        laneGroups[i]->printLaneGroupInfo();  // ï¿½ï¿½ï¿½Lï¿½Cï¿½ï¿½ LaneGroup ï¿½ï¿½ï¿½Hï¿½ï¿½
     }
 }

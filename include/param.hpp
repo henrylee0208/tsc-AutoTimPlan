@@ -1,14 +1,41 @@
 #pragma once
 
-#define PCU_CAR 1
-#define PCU_MOTOR 0.3
-#define PCU_BIGCAR 1.5
 
+#define PATH_DATAFOLDER "../data/"
 #define PATH_SIGSET "../config/sigset.json"
 #define PATH_PHASEORDER "../config/phaseorder.json"
 #define PATH_SEGMENTATION "../config/segmentation.json"
 #define PATH_NETWORK "../config/network.json"
+#define PATH_5F15DEFAULT "../config/5f15_default.json"
+#define PATH_5F16DEFAULT "../config/5f16_default.json"
+#define PATH_LOGFILE "../logfile.txt"
 
-#define PATH_DATAFOLDER "../data/"
+
+
+#define PATH_OUTPUTFOLDER "../output/"
+#define PATH_OUTPUT_TIMINGPLAN_CSV "_TimingPlan.csv"
+
+#define FIXED_TIMESEGMENTATION true
+#define FIXED_CYCLE true
+#define FIXED_PHF true
+
+
+#define PCU_CAR 1
+#define PCU_MOTOR 0.3
+#define PCU_BIGCAR 1.5
+
+#define PHF_MAX 1.0
+#define PHF_MIN 0.85
+#define PHF_VALUE 1.0
+
+#define DAYSOFDATA 4
+#define DATADISCOUNT 0.9
+#define SIGSETID_BEG 11
+#define SIGSETID_END 20
+#define PEDTIME_INCLUDED true
+
+
+
+
 
 
