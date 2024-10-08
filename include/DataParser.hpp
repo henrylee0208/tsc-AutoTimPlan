@@ -12,6 +12,7 @@
 
 #include "DataType.hpp"
 #include "LaneGroup.hpp"
+#include "param.hpp"
 
 // DataParser class to parse CSV data and sum vehicles by specified time ranges.
 class DataParser {

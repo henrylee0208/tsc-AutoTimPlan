@@ -12,7 +12,7 @@
 
 TrafficSignalControl::TrafficSignalControl(std::tm tm_day): date(tm_day){
     daygroup = tm_day.tm_wday;
-    if (daygroup ==0) daygroup = 7;
+    if (daygroup ==0) daygroup = SUNDAYINDEX;
 
     //read sigset.json file
     std::ifstream file_sigset(PATH_SIGSET);

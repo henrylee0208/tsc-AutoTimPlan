@@ -117,7 +117,7 @@ int main()
 
         //find the weekday 
         int weekday = tm_today.tm_wday;
-        if (weekday ==0) weekday=7; //setting Sunday daygroup from 0 to 7
+        if (weekday ==0) weekday=SUNDAYINDEX; //setting Sunday daygroup from 0 to 7
         if(entry["daygroup"]!=weekday) continue;
 
         std::string begTime = entry["beg_time"];
@@ -139,7 +139,7 @@ int main()
     }
 
     tsc_YanpingZhshan->calc_timing_plan();
-    tsc_YanpingZhshan->printTimingPlan();
+    // tsc_YanpingZhshan->printTimingPlan();
     tsc_YanpingZhshan->outputTimingPlantoCSV();
 
     writeLog("Done!");

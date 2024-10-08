@@ -45,7 +45,7 @@ class TrafficSignalControl{
     
     private:
         std::tm date;
-        int daygroup;
+        int daygroup=1;
         nlohmann::json sigset;
         nlohmann::json phaseorder;
         nlohmann::json segmentation;

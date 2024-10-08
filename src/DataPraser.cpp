@@ -97,28 +97,28 @@ void DataParser::sumVehiclesByTimeRanges(
         std::tm startTime = parseTime(timeRange.first);
         std::tm endTime = parseTime(timeRange.second);
 
-        int rangeStartT = startTime.tm_hour*60+startTime.tm_min;
-        int rangeEndT = endTime.tm_hour*60+endTime.tm_min;
+        int rangeStartT = startTime.tm_hour*MINOFHOUR+startTime.tm_min;
+        int rangeEndT = endTime.tm_hour*MINOFHOUR+endTime.tm_min;
 
 
         // if the 'rangeEndT' time period is 0:00 set as 1440
         if (rangeEndT==0){
-            rangeEndT = 1440;//24*60 means next day
+            rangeEndT = MINOFDAY;//24*60 means next day
         }
 
         // Create a map to store the summed results for each unique Dir and Approach combination.
         std::map<std::pair<TurnType,std::string>, TrafficData> dirApproachMap;
 
-        float car=0;
-        float bigcar=0;
-        float motor=0;
-        int data_cnt=0;
+        // float car=0;
+        // float bigcar=0;
+        // float motor=0;
+        // int data_cnt=0;
 
         // Sum vehicle counts for each unique Dir and Approach.
 
         for (const auto& entry : tmp_data) {
             
-            int dataTime = entry.DataStartTime.tm_hour*60+entry.DataStartTime.tm_min;
+            int dataTime = entry.DataStartTime.tm_hour*SUNDAYINDEX+entry.DataStartTime.tm_min;
             // std::cout<<entry.DataStartTime.tm_hour<<entry.DataStartTime.tm_min<<std::endl;     
             // Check if the entry is within the specified time range
             if (dataTime >= rangeStartT && dataTime < rangeEndT) {
@@ -140,16 +140,16 @@ void DataParser::sumVehiclesByTimeRanges(
                 dirApproachMap[dirApproachKey].Car += entry.Car;
                 dirApproachMap[dirApproachKey].Motor += entry.Motor;
 
-                car+=(float)entry.Car;
-                bigcar+=(float)entry.BigCar;
-                motor+=(float)entry.Motor;
+                // car+=(float)entry.Car;
+                // bigcar+=(float)entry.BigCar;
+                // motor+=(float)entry.Motor;
 
                 
             }
 
-            data_cnt++;
+            // data_cnt++;
         }
-        std::cout<<startTime.tm_hour<<":"<<startTime.tm_min<<"--"<<endTime.tm_hour<<":"<<endTime.tm_min<<" "<<bigcar<<"-"<<car<<"-"<<motor<<"-"<<data_cnt<<std::endl;
+        // std::cout<<startTime.tm_hour<<":"<<startTime.tm_min<<"--"<<endTime.tm_hour<<":"<<endTime.tm_min<<" "<<bigcar<<"-"<<car<<"-"<<motor<<"-"<<data_cnt<<std::endl;
 
         for (auto& entry : dirApproachMap) {
             entry.second.total_PCU = entry.second.BigCar*PCU_BIGCAR+entry.second.Car*PCU_CAR+entry.second.Motor*PCU_MOTOR;
@@ -179,13 +179,13 @@ void DataParser::sumVehiclesByTimeRangesBylanegroup(
         std::tm startTime = parseTime(timeRange.first);
         std::tm endTime = parseTime(timeRange.second);
 
-        int rangeStartT = startTime.tm_hour*60+startTime.tm_min;
-        int rangeEndT = endTime.tm_hour*60+endTime.tm_min;
+        int rangeStartT = startTime.tm_hour*MINOFHOUR+startTime.tm_min;
+        int rangeEndT = endTime.tm_hour*MINOFHOUR+endTime.tm_min;
 
 
         // if the 'rangeEndT' time period is 0:00 set as 1440
         if (rangeEndT==0){
-            rangeEndT = 1440;//24*60 means next day
+            rangeEndT = MINOFDAY;//24*60 means next day
         }
         // std::cout<<startTime.tm_hour<<":"<<startTime.tm_min<<"--"<<endTime.tm_hour<<":"<<endTime.tm_min<<std::endl;
         
@@ -211,7 +211,7 @@ void DataParser::sumVehiclesByTimeRangesBylanegroup(
 
         //add data  if data is in the time period range and also find its lanegroup
         for (const auto& entry : tmp_data) {
-            int dataTime = entry.DataStartTime.tm_hour*60+entry.DataStartTime.tm_min;
+            int dataTime = entry.DataStartTime.tm_hour*MINOFHOUR+entry.DataStartTime.tm_min;
             std::string s_dir = turnTypeToString(entry.Dir);
 
             if (dataTime >= rangeStartT && dataTime < rangeEndT) {  

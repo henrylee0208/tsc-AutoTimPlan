@@ -1,5 +1,9 @@
 #pragma once
 
+#define MINOFDAY 1440
+#define MINOFHOUR 60
+#define CHARBUFFERSIZE 80
+#define SUNDAYINDEX 7
 
 #define PATH_DATAFOLDER "../data/"
 #define PATH_SIGSET "../config/sigset.json"
@@ -9,7 +13,6 @@
 #define PATH_5F15DEFAULT "../config/5f15_default.json"
 #define PATH_5F16DEFAULT "../config/5f16_default.json"
 #define PATH_LOGFILE "../logfile.txt"
-
 #define PATH_OUTPUTFOLDER "../output/"
 #define PATH_OUTPUT_TIMINGPLAN_CSV "_TimingPlan.csv"
 
@@ -32,6 +35,8 @@
 #define SIGSETID_BEG 11
 #define SIGSETID_END 20
 #define PEDTIME_INCLUDED true
+
+
 
 
 

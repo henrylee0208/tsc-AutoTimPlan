@@ -57,7 +57,7 @@ std::string turnTypeToString(std::vector<TurnType> turnType) {
    
 }
 
-// ³o­Ó¨ç¼Æ±N TurnType Âà´«¬°¹ïÀ³ªº¦r¥À¶°¦X
+// ï¿½oï¿½Ó¨ï¿½Æ±N TurnType ï¿½à´«ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½rï¿½ï¿½ï¿½ï¿½ï¿½X
 std::vector<TurnType> getTurnTypeLetters(TurnType type) {
 
     std::vector<TurnType> sturntype;
@@ -120,8 +120,7 @@ bool isTurnTypeExists(std::vector<TurnType> v_turn, TurnType turn){
 }
 
 std::string dateToString(const std::tm& time) {
-    char buffer[100];
-    // ¨Ï¥Î strftime ±N std::tm Âà´«¬°«ü©w®æ¦¡ªº¦r²Å¦ê
+    char buffer[CHARBUFFERSIZE];
     std::strftime(buffer, sizeof(buffer), "%Y-%m-%d", &time);
     return std::string(buffer);
 }
@@ -140,19 +139,19 @@ std::tm parseTime(const std::string& timeStr) {
 
 std::string currentDateTime() {
     std::time_t now = std::time(nullptr);
-    char buf[80];
+    char buf[CHARBUFFERSIZE];
 
     std::tm localTime;
-    localtime_s(&localTime, &now);  // ¨Ï¥Î localtime_s ´À¥N localtime
+    localtime_s(&localTime, &now);  // ï¿½Ï¥ï¿½ localtime_s ï¿½ï¿½ï¿½N localtime
 
-    std::strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &localTime);  // ¶Ç¤J¥»¦a®É¶¡ªº«ü¼Ð
+    std::strftime(buf, sizeof(buf), "%Y-%m-%d %H:%M:%S", &localTime);  // ï¿½Ç¤Jï¿½ï¿½ï¿½aï¿½É¶ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
 
     return std::string(buf);
 }
 
 void writeLog(const std::string& message) {
     std::string logname = PATH_LOGFILE;
-    std::ofstream logfile(logname, std::ios_base::app); // ¥H°l¥[¼Ò¦¡¥´¶}¤å¥ó
+    std::ofstream logfile(logname, std::ios_base::app); // ï¿½Hï¿½lï¿½[ï¿½Ò¦ï¿½ï¿½ï¿½ï¿½}ï¿½ï¿½ï¿½
     if (logfile.is_open()) {
         logfile << "[" << currentDateTime() << "] " << message << std::endl;
         logfile.close();
