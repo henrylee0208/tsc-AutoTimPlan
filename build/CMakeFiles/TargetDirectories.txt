@@ -1,3 +1,0 @@
-C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-taouyan/build/CMakeFiles/TSC_TAOYUAN.dir
-C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-taouyan/build/CMakeFiles/edit_cache.dir
-C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-taouyan/build/CMakeFiles/rebuild_cache.dir

@@ -8,15 +8,15 @@ Intersection::Intersection(){
 
     nlohmann::json network;
 
-    try {
+    // try {
     // Example of loading a large JSON file
-        std::ifstream file_net(PATH_NETWORK);
-        file_net >> network; // Read and parse JSON from the file
-    } catch (const std::exception& e) {
-        writeLog("[ERROR] load network.json failed");
-        std::cerr << "Error loading JSON data: " << e.what() << std::endl;
-        exit(1);
-    }
+    std::ifstream file_net(PATH_NETWORK);
+    file_net >> network; // Read and parse JSON from the file
+    // } catch (const std::exception& e) {
+    //     writeLog("[ERROR] load network.json failed");
+    //     std::cerr << "Error loading JSON data: " << e.what() << std::endl;
+    //     exit(1);
+    // }
     
     intr = network[0];
 

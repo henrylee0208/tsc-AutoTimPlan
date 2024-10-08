@@ -9,7 +9,7 @@
 // define lane structure
 class LaneGroup {
     public:
-        LaneGroup(int numLanes=1, std::string dirName="D0",std::string lgName="None"); // constructor
+        LaneGroup(int nlane, std::string dname, std::string lgn); // constructor
         ~LaneGroup(); // destructor
 
         // double getSaturationFlowRate(int laneNumber) const;
@@ -26,10 +26,10 @@ class LaneGroup {
 
     private:
         Lane* lanes;  
-        int numLanes;
-        double saturateflowrate;
-        std::string lgName;
-        std::string ApproachName;
+        int numLanes=1;
+        double saturateflowrate=0.0;
+        std::string lgName="None";
+        std::string ApproachName="D0";
         std::vector<TurnType> lgturntype;
         
 

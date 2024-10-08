@@ -10,8 +10,6 @@
 #define PATH_5F16DEFAULT "../config/5f16_default.json"
 #define PATH_LOGFILE "../logfile.txt"
 
-
-
 #define PATH_OUTPUTFOLDER "../output/"
 #define PATH_OUTPUT_TIMINGPLAN_CSV "_TimingPlan.csv"
 
@@ -29,6 +27,7 @@
 #define PHF_VALUE 1.0
 
 #define DAYSOFDATA 4
+#define DAYBACKWARD 7
 #define DATADISCOUNT 0.9
 #define SIGSETID_BEG 11
 #define SIGSETID_END 20

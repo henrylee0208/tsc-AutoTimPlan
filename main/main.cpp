@@ -28,7 +28,7 @@ int main()
     }
     std::tm tm_today = localTime;
     // std::cout <<"SettingDate is "<< 1 + tm_today.tm_mon <<"/"<< tm_today.tm_mday << std::endl;
-    std::string s_start="SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
+    std::string s_start="[INFO]SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
     writeLog(s_start);
 
     //----------------------------------------------------------------
@@ -43,7 +43,7 @@ int main()
 
     // auto intr_YanpingZhshan = std::make_unique<Intersection>(network[0]);
     auto intr_YanpingZhshan = std::make_unique<Intersection>();
-    writeLog("Network Setting Done!");
+    writeLog("[INFO]Network Setting Done!");
 
     //----------------------------------------------------------------
     //---setting TSC--------------------------------------------------
@@ -80,7 +80,7 @@ int main()
     //Create and read data from csv
     std::vector<std::unique_ptr<DataParser>> parser; //save the input data
     for (int i=0;i<DAYSOFDATA;i++){
-        int backdate = (i+1)*7;
+        int backdate = (i+1)*DAYBACKWARD;
         std::tm tm_filedate = tm_today;
         tm_filedate.tm_mday -= backdate;
         std::mktime(&tm_filedate);
@@ -117,7 +117,7 @@ int main()
 
         //find the weekday 
         int weekday = tm_today.tm_wday;
-        if (weekday ==0) weekday=7;
+        if (weekday ==0) weekday=7; //setting Sunday daygroup from 0 to 7
         if(entry["daygroup"]!=weekday) continue;
 
         std::string begTime = entry["beg_time"];
@@ -139,7 +139,7 @@ int main()
     }
 
     tsc_YanpingZhshan->calc_timing_plan();
-    // tsc_YanpingZhshan->printTimingPlan();
+    tsc_YanpingZhshan->printTimingPlan();
     tsc_YanpingZhshan->outputTimingPlantoCSV();
 
     writeLog("Done!");

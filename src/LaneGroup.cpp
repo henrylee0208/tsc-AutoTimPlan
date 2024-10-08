@@ -3,7 +3,7 @@
 
 
 LaneGroup::LaneGroup(int nlane, std::string dname, std::string lgn){
-    lanes = new Lane[numLanes];
+    lanes = new Lane[nlane];
 
     numLanes = nlane;
     ApproachName = dname;
