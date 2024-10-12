@@ -1,1 +1,7 @@
+# Ignore the build directory
 /build/
+
+
+# Ignore the output fIle and logs
+/output/
+logfile.txt

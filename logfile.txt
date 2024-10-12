@@ -27,3 +27,96 @@
 [2024-10-08 14:11:30] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-17.csv
 [2024-10-08 14:11:30] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-10.csv
 [2024-10-08 14:11:30] Done!
+[2024-10-09 15:03:33] [INFO]SettingDate:10/9
+[2024-10-09 15:03:33] [INFO]Network Setting Done!
+[2024-10-09 15:03:33] TSC Setting Done!
+[2024-10-09 15:03:33] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-02.csv
+[2024-10-09 15:03:34] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-11.csv
+[2024-10-09 15:03:34] Done!
+[2024-10-09 15:06:44] [INFO]SettingDate:10/9
+[2024-10-09 15:06:44] [INFO]Network Setting Done!
+[2024-10-09 15:06:44] TSC Setting Done!
+[2024-10-09 15:06:44] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-02.csv
+[2024-10-09 15:06:44] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-11.csv
+[2024-10-09 15:06:44] Done!
+[2024-10-12 14:33:11] [INFO]SettingDate:10/13
+[2024-10-12 14:33:11] [INFO]Network Setting Done!
+[2024-10-12 14:33:11] TSC Setting Done!
+[2024-10-12 14:33:11] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-05.csv
+[2024-10-12 14:33:12] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-14.csv
+[2024-10-12 14:33:12] Done!
+[2024-10-12 14:38:56] [INFO]SettingDate:10/13
+[2024-10-12 14:38:56] [INFO]Network Setting Done!
+[2024-10-12 14:38:56] TSC Setting Done!
+[2024-10-12 14:38:56] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 14:38:57] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 14:38:57] Done!
+[2024-10-12 15:42:29] [INFO]SettingDate:10/13
+[2024-10-12 15:42:29] [INFO]Network Setting Done!
+[2024-10-12 15:42:29] TSC Setting Done!
+[2024-10-12 15:42:29] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 15:42:29] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 15:42:30] Done!
+[2024-10-12 15:43:06] [INFO]SettingDate:10/13
+[2024-10-12 15:43:06] [INFO]Network Setting Done!
+[2024-10-12 15:43:06] TSC Setting Done!
+[2024-10-12 15:43:06] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 15:43:06] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 15:43:06] Done!
+[2024-10-12 15:44:57] [INFO]SettingDate:10/13
+[2024-10-12 15:44:57] [INFO]Network Setting Done!
+[2024-10-12 15:44:57] TSC Setting Done!
+[2024-10-12 15:44:57] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 15:44:57] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 15:44:57] Done!
+[2024-10-12 15:58:23] [INFO]SettingDate:10/13
+[2024-10-12 15:58:23] [INFO]Network Setting Done!
+[2024-10-12 15:58:23] TSC Setting Done!
+[2024-10-12 15:58:23] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 15:58:23] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 15:58:23] Done!
+[2024-10-12 16:00:49] [INFO]SettingDate:10/13
+[2024-10-12 16:00:49] [INFO]Network Setting Done!
+[2024-10-12 16:00:49] TSC Setting Done!
+[2024-10-12 16:00:49] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:00:49] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:00:50] Done!
+[2024-10-12 16:08:19] [INFO]SettingDate:10/13
+[2024-10-12 16:08:19] [INFO]Network Setting Done!
+[2024-10-12 16:08:19] TSC Setting Done!
+[2024-10-12 16:08:19] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:08:19] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:08:19] Done!
+[2024-10-12 16:08:45] [INFO]SettingDate:10/13
+[2024-10-12 16:08:45] [INFO]Network Setting Done!
+[2024-10-12 16:08:45] TSC Setting Done!
+[2024-10-12 16:08:45] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:08:46] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:08:46] Done!
+[2024-10-12 16:08:53] [INFO]SettingDate:10/13
+[2024-10-12 16:08:53] [INFO]Network Setting Done!
+[2024-10-12 16:08:53] TSC Setting Done!
+[2024-10-12 16:08:53] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:08:54] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:10:19] [INFO]SettingDate:10/13
+[2024-10-12 16:10:19] [INFO]Network Setting Done!
+[2024-10-12 16:10:19] TSC Setting Done!
+[2024-10-12 16:10:19] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:10:19] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:39:30] [INFO]SettingDate:10/13
+[2024-10-12 16:39:30] [INFO]Network Setting Done!
+[2024-10-12 16:39:30] TSC Setting Done!
+[2024-10-12 16:39:30] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:39:31] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:42:46] [INFO]SettingDate:10/13
+[2024-10-12 16:42:46] [INFO]Network Setting Done!
+[2024-10-12 16:42:46] TSC Setting Done!
+[2024-10-12 16:42:46] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:42:46] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:42:47] Done!
+[2024-10-12 16:48:28] [INFO]SettingDate:10/13
+[2024-10-12 16:48:28] [INFO]Network Setting Done!
+[2024-10-12 16:48:28] TSC Setting Done!
+[2024-10-12 16:48:28] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-10-06.csv
+[2024-10-12 16:48:28] [WARNING] File not exists: ../data/Taoyuan_YanpingZhshan_2024-09-15.csv
+[2024-10-12 16:48:28] Done!

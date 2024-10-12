@@ -15,6 +15,7 @@
 #define PATH_LOGFILE "../logfile.txt"
 #define PATH_OUTPUTFOLDER "../output/"
 #define PATH_OUTPUT_TIMINGPLAN_CSV "_TimingPlan.csv"
+#define PATH_OUTPUT_TIMINGPLAN_JSON "_TimingPlan.json"
 
 #define FIXED_TIMESEGMENTATION true
 #define FIXED_CYCLE true
@@ -29,6 +30,7 @@
 #define PHF_MIN 0.85
 #define PHF_VALUE 1.0
 
+#define SETDAYAFTERTODAY 1 // 0 means today in localtime.
 #define DAYSOFDATA 4
 #define DAYBACKWARD 7
 #define DATADISCOUNT 0.9

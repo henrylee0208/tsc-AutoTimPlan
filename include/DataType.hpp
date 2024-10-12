@@ -75,3 +75,4 @@ std::tm parseTime(const std::string& timeStr);
 
 std::string currentDateTime();
 void writeLog(const std::string& message);
+std::string timeToString_hhmm(const std::tm& timeStruct);

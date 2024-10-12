@@ -163,7 +163,11 @@ void TrafficSignalControl::set_Ped_Y_ARtime(TimmingPlan& timeplan){
                 break;
             }
         }
-        if(unfind) std::cerr<<"Can't find sigid:"<<timeplan.sig["sigsetid"]<<" Phase :"<<phid<<" signal data"<<std::endl;
+        if(unfind) {
+            std::string s_log = "[ERROR] Can't find sigid:"+ timeplan.sig["sigsetid"].get<std::string>() + " Phase :" + phid +" signal data";
+            writeLog(s_log);
+            // std::cerr<<"Can't find sigid:"<<timeplan.sig["sigsetid"]<<" Phase :"<<phid<<" signal data"<<std::endl;
+        }
     }
 }
 
@@ -247,7 +251,7 @@ void TrafficSignalControl::calc_greenratio(TimmingPlan& timeplan){
                 tmp_g.push_back((int)std::round(it->second*total_green));
             } 
             else {
-                std::cerr << "No matching greenratio in std::vector<std::pair<int,double>> greenratio" << std::endl;
+                std::cerr << "No matching greenratio in std::vector<std::pair<int,double>> green ratio" << std::endl;
             }
         fixed_g.push_back(false);
         }
@@ -355,7 +359,7 @@ void TrafficSignalControl::outputTimingPlantoCSV() const{
 
     //data
     for(auto& tplan : timingplan){
-        outFile<<tplan.daygroup<<","<<tplan.seq_index<<","<<tplan.phaseorderid<<",";
+        outFile<<tplan.daygroup<<","<<tplan.seq_index<<","<<tplan.sigsetid<<","<<tplan.phaseorderid<<",";
         outFile<<tplan.DataStartTime.tm_hour<<":"<<tplan.DataStartTime.tm_min<<",";
         outFile<<tplan.DataEndTime.tm_hour<<":"<<tplan.DataEndTime.tm_min<<",";
         for (int i=0;i<tplan.num_phase;i++){
@@ -366,6 +370,57 @@ void TrafficSignalControl::outputTimingPlantoCSV() const{
     }
     
     
+}
+
+void TrafficSignalControl::outputTimingPlantoJSON()const{
+    std::string s_date = std::to_string(date.tm_year+1900)+"-"+std::to_string(date.tm_mon+1)+"-"+std::to_string(date.tm_mday);
+    std::string filepath = PATH_OUTPUTFOLDER+s_date+PATH_OUTPUT_TIMINGPLAN_JSON;
+    std::ofstream outFile(filepath);
+
+
+
+    // create a json format
+    nlohmann::json output_timingPlan;
+
+    for(auto& tplan : timingplan){
+        
+
+        //write phase info into json
+        nlohmann::json phases=nlohmann::json::array();
+        for (int i=0;i< tplan.num_phase;i++){
+            nlohmann::json ph;
+            ph={
+                {"G",tplan.green[i]},
+                {"PedFlash",tplan.pedflash[i]},
+                {"PedRed",tplan.pedred[i]},
+                {"Y",tplan.yellow[i]},
+                {"AR",tplan.allred[i]},
+            };
+            phases.push_back(ph);
+        }
+
+        //write time into string
+
+
+        //put all info into entry
+        nlohmann::json entry ={
+            {"Daygroup",tplan.daygroup},
+            {"Seq_index",tplan.seq_index},
+            {"SigsetID",tplan.sigsetid},
+            {"PhaseorderID",tplan.phaseorderid},
+            {"StartTime",timeToString_hhmm(tplan.DataStartTime)},
+            {"EndTime",timeToString_hhmm(tplan.DataEndTime)},
+            {"Phase",phases},
+        };
+
+        output_timingPlan.push_back(entry);
+    }    
+
+    outFile<<output_timingPlan.dump(4);
+
+    outFile.close();
+
+
 }
 
 std::string TrafficSignalControl::getphaseorderbysigset(std::string sigid){

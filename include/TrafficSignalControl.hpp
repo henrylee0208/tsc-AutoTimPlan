@@ -4,6 +4,7 @@
 #include <fstream>
 #include <iostream>
 #include <algorithm>
+#include <sstream>
 
 #include "nlohmann/json.hpp"
 #include "DataType.hpp"
@@ -24,6 +25,7 @@ class TrafficSignalControl{
 
         void printTimingPlan() const;
         void outputTimingPlantoCSV()const;
+        void outputTimingPlantoJSON()const;
 
 
         std::string getphaseorderbysigset(std::string sigid);

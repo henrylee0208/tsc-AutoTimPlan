@@ -27,7 +27,8 @@ int main()
         return 1;
     }
     std::tm tm_today = localTime;
-    // std::cout <<"SettingDate is "<< 1 + tm_today.tm_mon <<"/"<< tm_today.tm_mday << std::endl;
+    tm_today.tm_mday+=SETDAYAFTERTODAY;
+    std::mktime(&tm_today);
     std::string s_start="[INFO]SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
     writeLog(s_start);
 
@@ -101,8 +102,6 @@ int main()
         else{
             std::string log = "[WARNING] File not exists: "+filename;
             writeLog(log);
-            // std::cerr <<  << filename << std::endl;
-
         }
     }
     if(parser.empty()) {
@@ -141,6 +140,7 @@ int main()
     tsc_YanpingZhshan->calc_timing_plan();
     // tsc_YanpingZhshan->printTimingPlan();
     tsc_YanpingZhshan->outputTimingPlantoCSV();
+    tsc_YanpingZhshan->outputTimingPlantoJSON();
 
     writeLog("Done!");
     return 0;

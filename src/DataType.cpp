@@ -149,6 +149,8 @@ std::string currentDateTime() {
     return std::string(buf);
 }
 
+
+
 void writeLog(const std::string& message) {
     std::string logname = PATH_LOGFILE;
     std::ofstream logfile(logname, std::ios_base::app); // �H�l�[�Ҧ����}���
@@ -158,4 +160,21 @@ void writeLog(const std::string& message) {
     } else {
         std::cerr << "Unable to open log file." << std::endl;
     }
+}
+
+std::string timeToString_hhmm(const std::tm& timeStruct) {
+    std::ostringstream oss;
+ 
+    // Add the hour and minute to the string stream
+    if (timeStruct.tm_hour < 10) {
+        oss << '0'; // Add leading zero for hours less than 10
+    }
+    oss << timeStruct.tm_hour << ":";
+ 
+    if (timeStruct.tm_min < 10) {
+        oss << '0'; // Add leading zero for minutes less than 10
+    }
+    oss << timeStruct.tm_min;
+ 
+    return oss.str();
 }
