@@ -151,11 +151,18 @@ std::string currentDateTime() {
 
 
 
-void writeLog(const std::string& message) {
+void writeLog(const std::string& message,LogMSG ltype) {
     std::string logname = PATH_LOGFILE;
     std::ofstream logfile(logname, std::ios_base::app); // �H�l�[�Ҧ����}���
     if (logfile.is_open()) {
-        logfile << "[" << currentDateTime() << "] " << message << std::endl;
+        logfile << "[" << currentDateTime() << "] ";
+        
+        if(ltype == LogMSG::INFO) {logfile<<"[INFO] ";}
+        else if(ltype == LogMSG::ERR) {logfile<<"[ERROR] ";}
+        else if(ltype == LogMSG::WARNING) {logfile<<"[WARNING] ";}
+        else;
+
+        logfile<< message << std::endl;
         logfile.close();
     } else {
         std::cerr << "Unable to open log file." << std::endl;

@@ -13,7 +13,6 @@ Intersection::Intersection(){
     std::ifstream file_net(PATH_NETWORK);
     file_net >> network; // Read and parse JSON from the file
     // } catch (const std::exception& e) {
-    //     writeLog("[ERROR] load network.json failed");
     //     std::cerr << "Error loading JSON data: " << e.what() << std::endl;
     //     exit(1);
     // }
@@ -22,7 +21,7 @@ Intersection::Intersection(){
 
 
     if (intr.empty()){
-        writeLog("[ERROR] load network.json failed");
+        writeLog("Load network.json failed",LogMSG::ERR);
         exit(1);
         // std::cerr<<"network.json is empty"<<std::endl;
     }

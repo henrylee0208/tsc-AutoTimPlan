@@ -23,14 +23,14 @@ int main()
 
     if (localtime_s(&localTime, &currentTime) != 0)
     {
-        writeLog("[ERROR] Failed to get local time");
+        writeLog("Failed to get local time",LogMSG::ERR);
         return 1;
     }
     std::tm tm_today = localTime;
     tm_today.tm_mday+=SETDAYAFTERTODAY;
     std::mktime(&tm_today);
-    std::string s_start="[INFO]SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
-    writeLog(s_start);
+    std::string s_start="SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
+    writeLog(s_start,LogMSG::INFO);
 
     //----------------------------------------------------------------
     //---setting intr : YanpingZhshan---------------------------------
@@ -44,7 +44,7 @@ int main()
 
     // auto intr_YanpingZhshan = std::make_unique<Intersection>(network[0]);
     auto intr_YanpingZhshan = std::make_unique<Intersection>();
-    writeLog("[INFO]Network Setting Done!");
+    writeLog("Network Setting Done!",LogMSG::INFO);
 
     //----------------------------------------------------------------
     //---setting TSC--------------------------------------------------
@@ -76,7 +76,7 @@ int main()
 
     // auto tsc_YanpingZhshan = std::make_unique<TrafficSignalControl>(sigset,segmentation,phaseorder,tm_today);
     auto tsc_YanpingZhshan = std::make_unique<TrafficSignalControl>(tm_today);
-    writeLog("TSC Setting Done!");
+    writeLog("TSC Setting Done!",LogMSG::INFO);
 
     //Create and read data from csv
     std::vector<std::unique_ptr<DataParser>> parser; //save the input data
@@ -100,12 +100,12 @@ int main()
 
         }
         else{
-            std::string log = "[WARNING] File not exists: "+filename;
-            writeLog(log);
+            std::string log = "File not exists: "+filename;
+            writeLog(log,LogMSG::WARNING);
         }
     }
     if(parser.empty()) {
-        writeLog("[ERROR] Data is empty!");
+        writeLog("Data is empty!",LogMSG::ERR);
         exit(1);
         }
     
@@ -142,6 +142,6 @@ int main()
     tsc_YanpingZhshan->outputTimingPlantoCSV();
     tsc_YanpingZhshan->outputTimingPlantoJSON();
 
-    writeLog("Done!");
+    writeLog("Done!",LogMSG::INFO);
     return 0;
 }

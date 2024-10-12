@@ -23,7 +23,9 @@ void DataParser::parseCSV(const std::string& filePath) {
     data_ori.clear();
     std::ifstream file(filePath);
     if (!file.is_open()) {
-        std::cerr << "Could not open file: " << filePath << std::endl;
+        std::string slog="Could not open file:" + filePath; 
+        writeLog(slog,LogMSG::ERR);
+        // std::cerr << "Could not open file: " << filePath << std::endl;
         return;
     }
     

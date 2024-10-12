@@ -21,6 +21,12 @@ enum class TurnType {
     N
 };
 
+enum class LogMSG{
+    INFO,
+    ERR,
+    WARNING
+};
+
 struct TrafficData {
     bool isVaild=true;
     std::tm DataStartTime ={};
@@ -65,6 +71,7 @@ struct TimmingPlan{
 
     bool is_pedtimeincluded=PEDTIME_INCLUDED;
 };
+
 std::vector<TurnType> getTurnTypeLetters(TurnType type);
 std::string turnTypeToString(std::vector<TurnType>);
 std::string turnTypeToString(TurnType turnType);
@@ -74,5 +81,5 @@ std::string dateToString(const std::tm& time);
 std::tm parseTime(const std::string& timeStr);
 
 std::string currentDateTime();
-void writeLog(const std::string& message);
+void writeLog(const std::string& message,LogMSG ltype);
 std::string timeToString_hhmm(const std::tm& timeStruct);

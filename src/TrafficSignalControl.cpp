@@ -17,7 +17,7 @@ TrafficSignalControl::TrafficSignalControl(std::tm tm_day): date(tm_day){
     //read sigset.json file
     std::ifstream file_sigset(PATH_SIGSET);
         if (!file_sigset.is_open()) {
-            writeLog("[ERROR] Could not open sigset.json file");
+            writeLog("Could not open sigset.json file",LogMSG::ERR);
             exit(1);
             // throw std::runtime_error("Could not open sigset.json file");
         }
@@ -26,7 +26,7 @@ TrafficSignalControl::TrafficSignalControl(std::tm tm_day): date(tm_day){
     //read segmentation.json file
     std::ifstream file_seg(PATH_SEGMENTATION);
         if (!file_seg.is_open()) {
-            writeLog("[ERROR] Could not open segmentation.json file");
+            writeLog("Could not open segmentation.json file",LogMSG::ERR);
             exit(1);
             // throw std::runtime_error("Could not open segmentation.json file");
         }
@@ -36,7 +36,7 @@ TrafficSignalControl::TrafficSignalControl(std::tm tm_day): date(tm_day){
     //read phaseorder.json file
     std::ifstream file_phase(PATH_PHASEORDER);
         if (!file_phase.is_open()) {
-            writeLog("[ERROR] Could not open phaseorder.json file");
+            writeLog("Could not open phaseorder.json file",LogMSG::ERR);
             exit(1);
             // throw std::runtime_error("Could not open phaseorder.json file");
         }
@@ -164,8 +164,8 @@ void TrafficSignalControl::set_Ped_Y_ARtime(TimmingPlan& timeplan){
             }
         }
         if(unfind) {
-            std::string s_log = "[ERROR] Can't find sigid:"+ timeplan.sig["sigsetid"].get<std::string>() + " Phase :" + phid +" signal data";
-            writeLog(s_log);
+            std::string s_log = "Can't find sigid:"+ timeplan.sig["sigsetid"].get<std::string>() + " Phase :" + phid +" signal data";
+            writeLog(s_log,LogMSG::ERR);
             // std::cerr<<"Can't find sigid:"<<timeplan.sig["sigsetid"]<<" Phase :"<<phid<<" signal data"<<std::endl;
         }
     }
