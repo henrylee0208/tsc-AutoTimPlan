@@ -390,6 +390,7 @@ void TrafficSignalControl::outputTimingPlantoJSON()const{
         for (int i=0;i< tplan.num_phase;i++){
             nlohmann::json ph;
             ph={
+                {"phid",i+1 },
                 {"G",tplan.green[i]},
                 {"PedFlash",tplan.pedflash[i]},
                 {"PedRed",tplan.pedred[i]},
