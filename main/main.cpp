@@ -12,6 +12,8 @@
 #include "TrafficSignalControl.hpp"
 #include "nlohmann/json.hpp"
 
+
+
 int main()
 {
     
@@ -27,6 +29,12 @@ int main()
         return 1;
     }
     std::tm tm_today = localTime;
+
+    tm_today.tm_year = 2024 - 1900;  
+    tm_today.tm_mon  = 10 - 1; 
+    tm_today.tm_mday = 15;
+    
+
     tm_today.tm_mday+=SETDAYAFTERTODAY;
     std::mktime(&tm_today);
     std::string s_start="SettingDate:"+std::to_string(1 + tm_today.tm_mon )+"/"+ std::to_string(tm_today.tm_mday);
@@ -140,7 +148,7 @@ int main()
     tsc_YanpingZhshan->calc_timing_plan();
     // tsc_YanpingZhshan->printTimingPlan();
     tsc_YanpingZhshan->outputTimingPlantoCSV();
-    tsc_YanpingZhshan->outputTimingPlantoJSON();
+    tsc_YanpingZhshan->outputTimingPlantoJSON(intr_YanpingZhshan->intr_name);
 
     writeLog("Done!",LogMSG::INFO);
     return 0;

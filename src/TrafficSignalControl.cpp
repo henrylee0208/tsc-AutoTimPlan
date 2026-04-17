@@ -285,7 +285,7 @@ void TrafficSignalControl::calc_greenratio(TimmingPlan& timeplan){
             break;
         }
         else;
-    }
+    } 
     if (res!=0) std::cerr<<"Value Error when setting green time, might not equal to cycle"<<std::endl;
     
     //check sum of tmp_g is equal to total_green
@@ -351,7 +351,7 @@ void TrafficSignalControl::outputTimingPlantoCSV() const{
     std::ofstream outFile(filepath);
 
     //fist line 
-    outFile <<"Daygroup,seq_index,sigsetid,phaseorderid,StartTime,EndTime,";
+    outFile <<"Daygroup,seq_index,planid,phaseorderid,StartTime,EndTime,";
     for (int i = 0; i <5;i++){
         outFile <<"Phase_"<<i+1<<"_G,"<<"Phase_"<<i+1<<"_PedFlash,"<<"Phase_"<<i+1<<"_PedRed,"<<"Phase_"<<i+1<<"_Y,"<<"Phase_"<<i+1<<"_R,";
     }
@@ -359,7 +359,7 @@ void TrafficSignalControl::outputTimingPlantoCSV() const{
 
     //data
     for(auto& tplan : timingplan){
-        outFile<<tplan.daygroup<<","<<tplan.seq_index<<","<<tplan.sigsetid<<","<<tplan.phaseorderid<<",";
+        outFile<<tplan.daygroup<<","<<tplan.seq_index<<","<<tplan.planid<<","<<tplan.phaseorderid<<",";
         outFile<<tplan.DataStartTime.tm_hour<<":"<<tplan.DataStartTime.tm_min<<",";
         outFile<<tplan.DataEndTime.tm_hour<<":"<<tplan.DataEndTime.tm_min<<",";
         for (int i=0;i<tplan.num_phase;i++){
@@ -372,7 +372,7 @@ void TrafficSignalControl::outputTimingPlantoCSV() const{
     
 }
 
-void TrafficSignalControl::outputTimingPlantoJSON()const{
+void TrafficSignalControl::outputTimingPlantoJSON(std::string intr_name)const{
     std::string s_date = std::to_string(date.tm_year+1900)+"-"+std::to_string(date.tm_mon+1)+"-"+std::to_string(date.tm_mday);
     std::string filepath = PATH_OUTPUTFOLDER+s_date+PATH_OUTPUT_TIMINGPLAN_JSON;
     std::ofstream outFile(filepath);
@@ -405,9 +405,10 @@ void TrafficSignalControl::outputTimingPlantoJSON()const{
 
         //put all info into entry
         nlohmann::json entry ={
+            {"IntrName",intr_name},
             {"Daygroup",tplan.daygroup},
             {"Seq_index",tplan.seq_index},
-            {"SigsetID",tplan.sigsetid},
+            {"Planid",std::stoi(tplan.planid)},
             {"PhaseorderID",tplan.phaseorderid},
             {"StartTime",timeToString_hhmm(tplan.DataStartTime)},
             {"EndTime",timeToString_hhmm(tplan.DataEndTime)},

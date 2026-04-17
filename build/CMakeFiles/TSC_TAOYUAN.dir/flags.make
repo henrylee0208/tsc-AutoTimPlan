@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = @CMakeFiles/TSC_TAOYUAN.dir/includes_CXX.rsp
 
-CXX_FLAGS = -stdlib=libc++ -static-libstdc++ -static-libgcc -O3 -DNDEBUG
+CXX_FLAGS = 
 

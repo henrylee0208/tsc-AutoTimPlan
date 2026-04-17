@@ -1,4 +1,4 @@
-# Install script for directory: C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-taouyan
+# Install script for directory: C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-AutoTimPlan
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -12,7 +12,7 @@ if(NOT DEFINED CMAKE_INSTALL_CONFIG_NAME)
     string(REGEX REPLACE "^[^A-Za-z0-9_]+" ""
            CMAKE_INSTALL_CONFIG_NAME "${BUILD_TYPE}")
   else()
-    set(CMAKE_INSTALL_CONFIG_NAME "Release")
+    set(CMAKE_INSTALL_CONFIG_NAME "")
   endif()
   message(STATUS "Install configuration: \"${CMAKE_INSTALL_CONFIG_NAME}\"")
 endif()
@@ -52,6 +52,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-  file(WRITE "C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-taouyan/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "C:/Users/13117/Desktop/ShaunKuan_Elan/Code/tsc-AutoTimPlan/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

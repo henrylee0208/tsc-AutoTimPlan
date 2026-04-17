@@ -34,8 +34,8 @@
 #define DAYSOFDATA 4
 #define DAYBACKWARD 7
 #define DATADISCOUNT 0.9
-#define SIGSETID_BEG 11
-#define SIGSETID_END 20
+#define SIGSETID_BEG 21
+#define SIGSETID_END 30
 #define PEDTIME_INCLUDED true
 
 

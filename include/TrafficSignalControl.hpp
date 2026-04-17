@@ -25,7 +25,7 @@ class TrafficSignalControl{
 
         void printTimingPlan() const;
         void outputTimingPlantoCSV()const;
-        void outputTimingPlantoJSON()const;
+        void outputTimingPlantoJSON(std::string intr_name)const;
 
 
         std::string getphaseorderbysigset(std::string sigid);

@@ -1,0 +1,43 @@
+{
+    "fixed_timesegmentation":true,
+    "fixed_cycle":true,
+    "fixed_phf":true,
+    "pedtime_included":true,
+
+    "pcu_car":1,
+    "pcu_motor":0.3,
+    "pcu_bigcar":1.5,
+
+    "phf_value":1.0,
+    "phf_max":1.0,
+    "phg_min":0.85,
+
+    "setdayaftertoday":1,
+    "daysofdata":4,
+    "datadiscount":0.9,
+    "sigsetid_beg":21,
+    "sigsetid_end":30
+    
+
+}
+
+/*
+
+
+#define PCU_CAR 1
+#define PCU_MOTOR 0.3
+#define PCU_BIGCAR 1.5
+
+#define PHF_MAX 1.0
+#define PHF_MIN 0.85
+#define PHF_VALUE 1.0
+
+#define SETDAYAFTERTODAY 1 // 0 means today in localtime.
+#define DAYSOFDATA 4
+#define DAYBACKWARD 7
+#define DATADISCOUNT 0.9
+#define SIGSETID_BEG 21
+#define SIGSETID_END 30
+#define PEDTIME_INCLUDED true
+
+*/
