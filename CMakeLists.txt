@@ -11,6 +11,6 @@ include_directories(lib)
 
 file(GLOB SOURCES "src/*.cpp")
 
-add_executable( TSC_TAOYUAN
+add_executable( TSC_AUTOTIMPLAN
                 "main/main.cpp"
                 ${SOURCES})

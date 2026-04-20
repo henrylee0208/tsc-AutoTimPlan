@@ -1,3 +1,0 @@
-"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\TSC_TAOYUAN.dir/objects.a
-D:\llvm-mingw-20240917-msvcrt-x86_64\bin\llvm-ar.exe qc CMakeFiles\TSC_TAOYUAN.dir/objects.a @CMakeFiles\TSC_TAOYUAN.dir\objects1.rsp
-D:\llvm-mingw-20240917-msvcrt-x86_64\bin\c++.exe -Wl,--whole-archive CMakeFiles\TSC_TAOYUAN.dir/objects.a -Wl,--no-whole-archive -o TSC_TAOYUAN.exe -Wl,--out-implib,libTSC_TAOYUAN.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\TSC_TAOYUAN.dir\linkLibs.rsp
